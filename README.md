@@ -1,16 +1,22 @@
-## Hi there 👋
+# Andria Linfante
 
-<!--
-**andrialinfante/andrialinfante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Healthcare Data Analyst | MS Health Informatics Candidate
 
-Here are some ideas to get you started:
+I am a data-driven professional transitioning into healthcare analytics with experience in statistical modeling, NLP, and applied machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills: 
+- Python (pandas, scikit-learn, matplotlib, seaborn, spaCy)
+- R (tidyverse, caret)
+- SQL
+- SAS
+- Tableau
+- Machine Learning (regression, SVM, SVR, model evaluation)
+- NLP (aspect mining, named entity recognition)
+- SPSS
+
+Focus Areas: 
+- Healthcare data systems
+- Predictive modeling
+- Clinical and population health analytics
+- Research and Development
+- Structured + unstructured healthcare data
